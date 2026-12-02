@@ -46,12 +46,12 @@ function "Webflow/Webflow -> Create All Business Listings" {
                       as   : "_category"
                     }
                   ]
-                  as   : "items.tag_id"
+                  as   : "items.tag_id."
                 }
                 {
                   name : "amenity_1"
                   input: {amenity_id: $output.$this}
-                  as   : "items.amenities"
+                  as   : "items.amenities."
                 }
                 {
                   name  : "places_cities_and_towns"
@@ -65,7 +65,7 @@ function "Webflow/Webflow -> Create All Business Listings" {
                       as    : "_places_regions"
                     }
                   ]
-                  as    : "items.partner_regions"
+                  as    : "items.partner_regions."
                 }
                 {
                   name : "s3_images"
@@ -250,12 +250,12 @@ function "Webflow/Webflow -> Create All Business Listings" {
                   as   : "_category"
                 }
               ]
-              as   : "items.tag_id"
+              as   : "items.tag_id."
             }
             {
               name : "amenity_1"
               input: {amenity_id: $output.$this}
-              as   : "items.amenities"
+              as   : "items.amenities."
             }
             {
               name  : "places_cities_and_towns"
@@ -269,7 +269,7 @@ function "Webflow/Webflow -> Create All Business Listings" {
                   as    : "_places_regions"
                 }
               ]
-              as    : "items.partner_regions"
+              as    : "items.partner_regions."
             }
             {
               name : "s3_images"
@@ -488,7 +488,7 @@ function "Webflow/Webflow -> Create All Business Listings" {
               as    : "_category"
             }
           ]
-          as   : "items.tag_id"
+          as   : "items.tag_id."
         }
         {
           name  : "places_cities_and_towns"
@@ -507,13 +507,13 @@ function "Webflow/Webflow -> Create All Business Listings" {
               as    : "_places_regions"
             }
           ]
-          as    : "items.partner_regions"
+          as    : "items.partner_regions."
         }
         {
           name  : "amenity_1"
           output: ["wf_id"]
           input : {amenity_id: $output.$this}
-          as    : "items.amenities"
+          as    : "items.amenities."
         }
         {
           name : "s3_images"

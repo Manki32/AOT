@@ -23,7 +23,7 @@ function "HubSpot/Hubspot -> Create All Event Listings" {
               as    : "_category"
             }
           ]
-          as   : "items.event_categories"
+          as   : "items.event_categories."
         }
         {
           name  : "places_cities_and_towns"
@@ -37,7 +37,7 @@ function "HubSpot/Hubspot -> Create All Event Listings" {
               as    : "_places_regions"
             }
           ]
-          as    : "items.partner_regions"
+          as    : "items.partner_regions."
         }
         {
           name  : "user_details_of_user"

@@ -22,17 +22,17 @@ function "HubSpot/Hubspot -> Create All Business Listings" {
               as   : "_category"
             }
           ]
-          as   : "items.tag_id"
+          as   : "items.tag_id."
         }
         {
           name : "amenity_1"
           input: {amenity_id: $output.$this}
-          as   : "items.amenities"
+          as   : "items.amenities."
         }
         {
           name : "places_cities_and_towns"
           input: {places_cities_and_towns_id: $output.$this}
-          as   : "items.partner_regions"
+          as   : "items.partner_regions."
         }
         {
           name  : "user_details_of_user"

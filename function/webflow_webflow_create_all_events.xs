@@ -45,12 +45,12 @@ function "Webflow/Webflow -> Create All Events" {
                   as   : "_category"
                 }
               ]
-              as   : "items.tag_id"
+              as   : "items.tag_id."
             }
             {
               name : "amenity_1"
               input: {amenity_id: $output.$this}
-              as   : "items.amenities"
+              as   : "items.amenities."
             }
             {
               name  : "places_cities_and_towns"
@@ -64,7 +64,7 @@ function "Webflow/Webflow -> Create All Events" {
                   as    : "_places_regions"
                 }
               ]
-              as    : "items.partner_regions"
+              as    : "items.partner_regions."
             }
             {
               name : "s3_images"
@@ -93,7 +93,7 @@ function "Webflow/Webflow -> Create All Events" {
                   as    : "_category"
                 }
               ]
-              as   : "items.event_categories"
+              as   : "items.event_categories."
             }
             {
               name  : "places_cities_and_towns"
@@ -107,13 +107,13 @@ function "Webflow/Webflow -> Create All Events" {
                   as    : "_places_regions"
                 }
               ]
-              as    : "items.partner_regions"
+              as    : "items.partner_regions."
             }
             {
               name  : "related_partners"
               output: ["wf_item_id"]
               input : {business_listing_cleanup_id: $output.$this}
-              as    : "items.related_partners"
+              as    : "items.related_partners."
             }
           ]
         } as $items
